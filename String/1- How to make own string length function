@@ -1,0 +1,18 @@
+#include<stdio.h>
+int mystringlength(const char *); // function declaration 
+void main(){
+  int i  ; 
+  char *ptr = "Satyam";
+  i= mystringlenght(ptr);
+  printf("%d",i);
+
+}
+int mystringlenght(const char *p){ // this function take string as input and to take string we use character pointer and return an interger ;
+ int count = 0; // it will tell us count of string lenght
+ while(*p!='\0'){ // it will check whether given character is null character or not , if it is not null then 
+  count ++;// count will increase by 1 and 
+  p++;// p will also increase by 1 and once we get null character then it will return count ;
+ 
+ }
+ return count;
+}
