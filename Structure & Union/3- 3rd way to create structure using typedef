@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include<string.h>
+typedef struct student{
+    int roll;
+    char name[20];
+} Satyam; // now satyam will use at the place of struct student 
+
+int main()
+{
+    
+    Satyam s1,s2;// here satyam use instead of struct student 
+    s1.roll = 20;
+    s2.roll = 30;
+   // s1.name = "pankaj";
+   strcpy(s1.name , "pankaj");
+    printf("%d",s1.roll);
+    printf("\n%s",s1.name);
+
+    return 0;
+}
