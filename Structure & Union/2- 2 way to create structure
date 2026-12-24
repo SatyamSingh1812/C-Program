@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include<string.h>
+struct student{
+    int roll;
+    char name[20];
+}s1,s2; // make variable global ;
+
+int main()
+{
+    
+    s1.roll = 20;
+    s2.roll = 30;
+   // s1.name = "pankaj";
+   strcpy(s1.name , "pankaj");
+    printf("%d",s1.roll);
+    printf("\n%s",s1.name);
+
+    return 0;
+}
