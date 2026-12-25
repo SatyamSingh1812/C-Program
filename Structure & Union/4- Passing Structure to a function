@@ -1,0 +1,24 @@
+// Structure pass as a value 
+#include <stdio.h>
+struct stu{
+    int roll;
+    char name[20];
+};
+void display(struct stu a)
+ {
+     printf("%d\n ",a.roll);
+     printf("%s",a.name);
+ }
+
+void main() 
+{
+    struct stu s ;//={10,"Satyam"};
+   printf("Enter your Roll number\n");
+   scanf("%d",&s.roll);
+    printf("Enter your name");
+    scanf(" %s",&s.name); 
+    display(s);
+
+    //return 0;
+}
+ 
