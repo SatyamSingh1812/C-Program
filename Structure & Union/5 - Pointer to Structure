@@ -1,0 +1,22 @@
+// how to deal with pointer to structure and how to access member using pointer 
+#include <stdio.h>
+struct stu{
+    int roll;
+    char name[20];
+};
+void display(struct stu *a)
+ {
+     printf("%d ",(*a).roll);
+     printf("%d ",a->roll); // arrow help when L_value is pointer to structure
+     printf("%s",(*a).name);
+ }
+
+void main() 
+{
+    struct stu s={12,"Satyam"};
+  
+    display(&s);
+
+    //return 0;
+}
+ 
