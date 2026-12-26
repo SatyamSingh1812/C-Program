@@ -1,0 +1,31 @@
+// how to write nested structure code in c- program
+#include<string.h>
+#include <stdio.h>
+struct date_of_birth{
+    int date;
+    int month;
+    int year;
+};
+struct student{
+    int roll;
+    char name[20];
+    struct date_of_birth DOB;
+    
+};
+
+int main()
+{
+    struct student s1;
+    s1.roll= 10;
+    strcpy(s1.name,"Satyam");
+    s1.DOB= (struct date_of_birth){10,03,1989};//this way
+    //or this way
+    s1.DOB.date= 10;
+    s1.DOB.month = 4;
+    s1.DOB.year = 1998;
+    printf("%d\n",s1.roll);
+    printf("%s\n",s1.name);
+    printf("%d%d%d",s1.DOB.date,s1.DOB.month,s1.DOB.year);
+
+    return 0;
+}
